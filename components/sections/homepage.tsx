@@ -41,15 +41,14 @@ export default function Homepage() {
             </div>
             <h1 className="inline">
               <span className="bg-gradient-to-b from-[#bfa260]/60 to-[#CFAA54] text-transparent bg-clip-text">
-                مُسثمر بلس:{" "}
+                مُسثمر عسير:{" "}
               </span>{" "}
-              بوابتك لاستكشاف فرص الإستثمار في المملكة{" "}
+              بوابتك لاستكشاف فرص الإستثمار في عسير الخير{" "}
             </h1>
           </main>
 
           <p className="text-xl text-muted-foreground md:w-10/12 mx-auto lg:mx-0">
-            نقدم لك الطريق المباشر للوصول إلى أفضل فرص الاستثمار بالمملكة
-            العربية السعودية
+            نقدم لك الطريق المباشر للوصول إلى أفضل فرص الاستثمار في منطقة عسير
           </p>
 
           <div className="space-y-6 md:space-y-0 md:space-x-4">

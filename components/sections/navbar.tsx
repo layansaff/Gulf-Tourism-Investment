@@ -82,7 +82,7 @@ export default function Navbar() {
                 height={40}
                 alt="Logo"
               />
-              مُستثمر بلس
+   قمم للاستثمار
             </a>
           </NavigationMenuItem>
 
@@ -106,7 +106,7 @@ export default function Navbar() {
                     className="scroll-m-20 text-2xl font-bold tracking-tight 
                      rounded-xl"
                   >
-                    مُستثمر بلس
+                    مُستثمر 
                   </SheetTitle>
                 </SheetHeader>
                 <nav className="flex flex-col justify-center items-center gap-2 mt-4">

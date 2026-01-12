@@ -2,42 +2,39 @@ import { InvestmentsProps } from "@/interfaces/investments";
 
 export const investments: InvestmentsProps[] = [
   {
-    title: "بناء عمارة سكنية فاخرة ",
-    investmentLocation: "الرياض",
-    investmentImage: "/assets/building.jpg",
-    investmentType: "عقاري",
-    Coast: 7500000,
+    title: "منتجع أكواخ السحاب السياحي",
+    investmentLocation: "أبها - السودة",
+    investmentImage: "/assets/resort.jpg",
+    investmentType: "سياحي",
+    Coast: 15000000,
     Contact:
-      "الاسم: محمد السالم | الهاتف: 0559094843 | البريد الإلكتروني: mohammed@gmail.com",
-    Date: "14 ديسمبر 2023 - 14 ديسمبر 2025",
-    Description: "عمارة سكنية مكونة من 6 طوابق و30 شقة",
+      "الاسم: أحمد العسيري | الهاتف: 0551234567 | البريد الإلكتروني: ahmed@asir-invest.sa",
+    Date: "01 يناير 2026 - 01 يناير 2028",
+    Description: "منتجع سياحي فاخر يضم 20 كوخاً خشبياً بإطلالة مباشرة على منحدرات السودة الجبلية",
     key: "1",
   },
   {
-    title: "بناء مستشفى في الهفوف ",
-    investmentLocation: "الأحساء",
-    investmentImage: "/assets/hospital.jpg",
-    investmentType: "صحي",
-    Coast: 100000000,
+    title: "فندق ومركز مؤتمرات تلال عسير",
+    investmentLocation: "خميس مشيط",
+    investmentImage: "/assets/hotel.jpg",
+    investmentType: "سياحي/تجاري",
+    Coast: 85000000,
     Contact:
-      "الاسم: علي الفرج | الهاتف: 0552467843 | البريد الإلكتروني: ali@gmail.com",
-    Date: "14 نوفمبر 2023 - 14 يناير 2025",
-    Description: "مستشفى مكونة من 50 عيادات و10 طوابق",
-
+      "الاسم: سعيد القحطاني | الهاتف: 0557654321 | البريد الإلكتروني: saeed@khamis-dev.sa",
+    Date: "15 فبراير 2026 - 15 فبراير 2029",
+    Description: "فندق فئة 5 نجوم يخدم قطاع سياحة الأعمال والمؤتمرات في قلب خميس مشيط",
     key: "2",
   },
   {
-    title: "مطعم في أجدان ",
-    investmentLocation: "الخبر",
-    investmentImage: "/assets/restaurant.jpg",
-    investmentType: "تجاري",
-
-    Coast: 100000000,
+    title: "مشروع ترميم القرية التراثية",
+    investmentLocation: "رجال ألمع",
+    investmentImage: "/assets/heritage.jpg",
+    investmentType: "سياحي/تراثي",
+    Coast: 12000000,
     Contact:
-      "الاسم: سالم الحربي | الهاتف: 0552525843 | البريد الإلكتروني: salem@gmail.com",
-    Date: "14 أبريل 2024 - 14 مارس 2025",
-    Description: "مطعم إيطالي فاخر في أجدان مكون من 3 طوابق",
-
+      "الاسم: خالد الألمعي | الهاتف: 0559988776 | البريد الإلكتروني: khaled@almaa-heritage.sa",
+    Date: "10 مارس 2026 - 10 مارس 2027",
+    Description: "تحويل مباني أثرية في قرية رجال ألمع إلى نزل تراثية ومطاعم شعبية للسياح",
     key: "3",
   },
 ];
